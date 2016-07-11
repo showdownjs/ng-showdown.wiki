@@ -42,6 +42,8 @@ To load this into ng-showdown, you can reference it like so.
 
 Taken from @jspizziri. See [Issue #28](https://github.com/showdownjs/ng-showdown/issues/28) for more details.
 
+[JsFiddle](https://jsfiddle.net/ov0q23Le/1/)
+
 I created my own `markdown` directive as an alternative to the `mardown-to-html` directive:
 
 ```js
