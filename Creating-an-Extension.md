@@ -1,6 +1,6 @@
 ## Example 1: Custom video extension
 
-This is a simple example of creating a custom markdown element. The extension is actually replacing some markdown text with a custom directive. The directive is `<video video-data="someVar"></video>. The extension assumes that `someVar` already exists on the page that the markdown is running on.
+This is a simple example of creating a custom markdown element. The extension is actually replacing some markdown text with a custom directive. The directive is `<video video-data="someVar"></video>`. The extension assumes that `someVar` already exists on the page that the markdown is running on.
 
 Here's the code:
 
